@@ -1,0 +1,46 @@
+{
+  "name": "modo-vos",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest",
+    "test:run": "vitest run",
+    "qa:writing": "tsx scripts/evaluate-writing-models.ts",
+    "qa:semantic": "node --env-file=.env.local --import tsx scripts/evaluate-semantic-pipeline.ts",
+    "qa:hybrid": "node --env-file=.env.local --env-file=.env.groq.local --import tsx scripts/evaluate-hybrid-pipeline.ts --hybrid-only",
+    "qa:hybrid:compare": "node --env-file=.env.local --env-file=.env.groq.local --import tsx scripts/evaluate-hybrid-pipeline.ts",
+    "check": "pnpm lint && pnpm typecheck && pnpm test:run && pnpm build"
+  },
+  "dependencies": {
+    "@supabase/ssr": "^0.12.3",
+    "@supabase/supabase-js": "^2.110.6",
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.24.0",
+    "next": "16.2.10",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.2",
+    "@testing-library/user-event": "^14.6.1",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.10",
+    "jsdom": "^29.1.1",
+    "supabase": "^2.109.1",
+    "tailwindcss": "^4",
+    "tsx": "^4.23.1",
+    "typescript": "^5",
+    "vitest": "^4.1.10"
+  }
+}
