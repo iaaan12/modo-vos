@@ -1,3 +1,5 @@
+![ModoVos: respuestas de chat que suenan a vos](.github/cover.webp)
+
 # ModoVos
 
 [![CI](https://github.com/iaaan12/modo-vos/actions/workflows/ci.yml/badge.svg)](https://github.com/iaaan12/modo-vos/actions/workflows/ci.yml)
